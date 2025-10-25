@@ -1,0 +1,13 @@
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(rgba(0,123,255,0.5), rgba(0,123,255,0.5)), url('https://source.unsplash.com/1600x600/?campus,students') no-repeat center/cover;
+  color: white;
+}
+.hero h1 { font-size: 48px; margin-bottom: 20px; }
+.hero p { font-size: 24px; margin-bottom: 30px; display: block; }
+.hero-buttons button {
+  margin: 0 10px; padding: 12px 30px; border: none; border-radius: 5px; cursor: pointer;
+}
+.hero-buttons .secondary { background-color: transparent; border: 2px solid white; color: white; }
+.hero-buttons button:hover { opacity: 0.85; }

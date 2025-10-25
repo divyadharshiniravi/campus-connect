@@ -1,0 +1,10 @@
+.testimonials {
+  text-align: center; padding: 80px 20px; background-color: #007bff; color: white;
+}
+.testimonials h2 { font-size: 32px; margin-bottom: 50px; }
+.testimonial-cards { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+.testimonial-card {
+  background-color: rgba(255,255,255,0.1); padding: 30px; border-radius: 15px; width: 250px;
+  transition: transform 0.3s ease;
+}
+.testimonial-card:hover { transform: translateY(-10px); }

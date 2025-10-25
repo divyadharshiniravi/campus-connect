@@ -1,0 +1,4 @@
+.faq { padding: 80px 20px; text-align: center; background-color: #fff; }
+.faq h2 { font-size: 32px; margin-bottom: 50px; }
+.faq-item { margin-bottom: 20px; cursor: pointer; }
+.faq-item p { margin-top: 10px; }

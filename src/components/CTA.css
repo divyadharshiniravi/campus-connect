@@ -1,0 +1,4 @@
+.cta { text-align: center; padding: 60px 20px; background-color: #28a745; color: white; }
+.cta h2 { font-size: 32px; margin-bottom: 30px; }
+.cta button { padding: 12px 30px; border: none; border-radius: 5px; background-color: white; color: #28a745; cursor: pointer; font-size: 18px; }
+.cta button:hover { background-color: #f8f9fa; }
