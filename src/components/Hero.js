@@ -1,4 +1,5 @@
 import React from "react";
+import { TypeAnimation } from "react-type-animation";
 import "./Hero.css";
 
 export default function Hero() {
@@ -7,9 +8,14 @@ export default function Hero() {
       <div className="hero-content">
         <h1>Welcome to CampusConnect</h1>
         <p>
-          <Typical
-            steps={['Rent & Lend Easily', 2000, 'Connect with Students', 2000, 'Safe Payments', 2000]}
-            loop={Infinity}
+          <TypeAnimation
+            sequence={[
+              'Rent & Lend Easily', 2000,
+              'Connect with Students', 2000,
+              'Safe Payments', 2000
+            ]}
+            speed={50}
+            repeat={Infinity}
             wrapper="span"
           />
         </p>
