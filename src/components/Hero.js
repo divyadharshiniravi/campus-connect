@@ -1,6 +1,5 @@
 import React from "react";
 import "./Hero.css";
-import Typical from "react-typical";
 
 export default function Hero() {
   return (
